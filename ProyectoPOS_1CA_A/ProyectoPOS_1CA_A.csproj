@@ -67,12 +67,14 @@
     </Compile>
     <Compile Include="CapaEntidades\Producto.cs" />
     <Compile Include="CapaEntidades\Producto2.cs" />
+    <Compile Include="CapaEntidades\Producto3.cs" />
     <Compile Include="CapaEntidades\RespuestaOperacion.cs" />
     <Compile Include="CapaEntidades\TipoPago.cs" />
     <Compile Include="CapaEntidades\Validaciones.cs" />
     <Compile Include="CapaEntidades\Venta.cs" />
     <Compile Include="CapaNegocio\CategoriaBLL.cs" />
     <Compile Include="CapaNegocio\ClienteBLL.cs" />
+    <Compile Include="CapaNegocio\ProductoBLL.cs" />
     <Compile Include="CapaNegocio\VentaBLL.cs" />
     <Compile Include="CapaPresentacion\Form1.cs">
       <SubType>Form</SubType>
